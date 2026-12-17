@@ -1,0 +1,21 @@
+code,statement,passed,evidence
+C01,revenue = cost_of_revenue + gross_profit (where all present),True,12 firm-years checked; max |diff|=0
+C02,0 < gross margin < 100%,True,"n=32; range=[0.156, 0.698]"
+C03,|net income| <= |revenue|,True,n=49; worst ratio=0.636
+C04,operating income <= gross profit,True,n=45 firm-years with both GP and OI; violations would imply OI built above GP
+C05,"one row per (ticker, fiscal_year)",True,"n=77 rows, 0 duplicates"
+C06,>= 4 fiscal years per firm,True,min years=4 across 7 firms
+C07,revenue > 0,True,"n=49; min=18,722,258,000"
+C08,single reporting currency per firm,True,7 firms; 2 currencies overall
+C09,region <-> exchange mapping,True,"US->NYSE/NASDAQ, GCC->Tadawul verified"
+C10,provenance tag on every row,True,"sources=['SEC_EDGAR_XBRL', 'YAHOO_FINANCE_TADAWUL']"
+C11,"net margin in sector bounds (Banks<=80%, others<=60%)",True,"n=49; range=[-0.221, 0.636]"
+C12,"effective tax proxy in [-20%, 60%] (material denominators)",True,"n=45; median=0.199; excluded below-materiality=0; annotated: US Tax Cuts and Jobs Act (TCJA, Dec-2017): one-time transition tax on foreign earnings lif"
+C13,interest expense sign >= 0,True,n=67 firm-years carry an interest tag; negative expense would signal a sign-convention error
+C14,|YoY revenue growth| < 200%,True,"n=41; range=[-0.23, 0.22]"
+C15,derived gross profit flagged,True,0 firm-years derived from revenue - cost; flag column present
+C16,annual frequency only,True,EDGAR durations 340-400 days; Tadawul annual income_stmt
+C17,tax sign consistent with income,True,n=74; negative-tax rows=1 (all explained); annotated: Negative income tax with positive income = TCJA remeasurement benefit (SEC 10-K FY2018) - 
+C18,core fields present for every firm,True,min usable years per firm=4
+C19,restatement dedup (latest filing wins),True,EDGAR rows sorted by filed date; last filing per fiscal year kept
+C20,deterministic ordering,True,"panel sorted by (region, ticker, fiscal_year)"

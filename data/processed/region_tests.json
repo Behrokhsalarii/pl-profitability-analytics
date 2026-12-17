@@ -1,0 +1,24 @@
+{
+  "net_margin": {
+    "test": "Mann-Whitney U (two-sided)",
+    "n_us": 33,
+    "n_gcc": 16,
+    "us_median": 0.18384526170077445,
+    "gcc_median": 0.15978528935423142,
+    "statistic": 255.0,
+    "pvalue": 0.856194418851859,
+    "alpha": 0.05,
+    "significant_at_5pct": false
+  },
+  "gross_margin": {
+    "test": "Mann-Whitney U (two-sided)",
+    "n_us": 20,
+    "n_gcc": 12,
+    "us_median": 0.5663905244647955,
+    "gcc_median": 0.29527517318189367,
+    "statistic": 220.0,
+    "pvalue": 0.0001074895988865539,
+    "alpha": 0.05,
+    "significant_at_5pct": true
+  }
+}

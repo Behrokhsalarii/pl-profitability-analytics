@@ -1,0 +1,1078 @@
+{
+  "ticker": "PG",
+  "cik": 80424,
+  "name": "The Procter & Gamble Company",
+  "exchange": "NYSE",
+  "currency": "USD",
+  "sector": "Consumer Defensive",
+  "source": "SEC_EDGAR_XBRL",
+  "retrieved_at": "2026-12-16T18:49:55.688737+00:00",
+  "concepts": {
+    "revenue": {
+      "tag": "Revenues",
+      "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/Revenues.json",
+      "rows": [
+        {
+          "fiscal_year": 2012,
+          "period_end": "2012-06-30",
+          "value": 28400000000.0,
+          "form": "10-K",
+          "filed": "2014-08-08",
+          "frame": "CY2012"
+        },
+        {
+          "fiscal_year": 2013,
+          "period_end": "2013-06-30",
+          "value": 29200000000.0,
+          "form": "10-K",
+          "filed": "2014-08-08",
+          "frame": "CY2013"
+        },
+        {
+          "fiscal_year": 2014,
+          "period_end": "2014-06-30",
+          "value": 29400000000.0,
+          "form": "10-K",
+          "filed": "2014-08-08",
+          "frame": "CY2014"
+        },
+        {
+          "fiscal_year": 2017,
+          "period_end": "2017-06-30",
+          "value": 65058000000.0,
+          "form": "10-K",
+          "filed": "2019-08-06",
+          "frame": "CY2017"
+        },
+        {
+          "fiscal_year": 2018,
+          "period_end": "2018-06-30",
+          "value": 66832000000.0,
+          "form": "10-K/A",
+          "filed": "2020-08-07",
+          "frame": "CY2018"
+        },
+        {
+          "fiscal_year": 2019,
+          "period_end": "2019-06-30",
+          "value": 67684000000.0,
+          "form": "10-K",
+          "filed": "2021-08-06",
+          "frame": "CY2019"
+        },
+        {
+          "fiscal_year": 2020,
+          "period_end": "2020-06-30",
+          "value": 70950000000.0,
+          "form": "10-K",
+          "filed": "2022-08-05",
+          "frame": "CY2020"
+        },
+        {
+          "fiscal_year": 2021,
+          "period_end": "2021-06-30",
+          "value": 76118000000.0,
+          "form": "10-K",
+          "filed": "2023-08-04",
+          "frame": "CY2021"
+        },
+        {
+          "fiscal_year": 2022,
+          "period_end": "2022-06-30",
+          "value": 80187000000.0,
+          "form": "10-K",
+          "filed": "2024-08-05",
+          "frame": "CY2022"
+        },
+        {
+          "fiscal_year": 2023,
+          "period_end": "2023-06-30",
+          "value": 82006000000.0,
+          "form": "10-K",
+          "filed": "2025-08-04",
+          "frame": "CY2023"
+        },
+        {
+          "fiscal_year": 2024,
+          "period_end": "2024-06-30",
+          "value": 84039000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2024"
+        },
+        {
+          "fiscal_year": 2025,
+          "period_end": "2025-06-30",
+          "value": 84284000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2025"
+        },
+        {
+          "fiscal_year": 2026,
+          "period_end": "2026-06-30",
+          "value": 87032000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2026"
+        }
+      ]
+    },
+    "operating_income": {
+      "tag": "OperatingIncomeLoss",
+      "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/OperatingIncomeLoss.json",
+      "rows": [
+        {
+          "fiscal_year": 2007,
+          "period_end": "2007-06-30",
+          "value": 14485000000.0,
+          "form": "8-K",
+          "filed": "2010-01-29",
+          "frame": "CY2007"
+        },
+        {
+          "fiscal_year": 2008,
+          "period_end": "2008-06-30",
+          "value": 15979000000.0,
+          "form": "10-K",
+          "filed": "2010-08-13",
+          "frame": "CY2008"
+        },
+        {
+          "fiscal_year": 2009,
+          "period_end": "2009-06-30",
+          "value": 15374000000.0,
+          "form": "8-K",
+          "filed": "2012-02-10",
+          "frame": "CY2009"
+        },
+        {
+          "fiscal_year": 2010,
+          "period_end": "2010-06-30",
+          "value": 15732000000.0,
+          "form": "10-K",
+          "filed": "2012-08-08",
+          "frame": "CY2010"
+        },
+        {
+          "fiscal_year": 2011,
+          "period_end": "2011-06-30",
+          "value": 15495000000.0,
+          "form": "8-K",
+          "filed": "2013-10-28",
+          "frame": "CY2011"
+        },
+        {
+          "fiscal_year": 2012,
+          "period_end": "2012-06-30",
+          "value": 13035000000.0,
+          "form": "10-K",
+          "filed": "2014-08-08",
+          "frame": "CY2012"
+        },
+        {
+          "fiscal_year": 2013,
+          "period_end": "2013-06-30",
+          "value": 13051000000.0,
+          "form": "8-K",
+          "filed": "2015-10-26",
+          "frame": "CY2013"
+        },
+        {
+          "fiscal_year": 2014,
+          "period_end": "2014-06-30",
+          "value": 13910000000.0,
+          "form": "10-K",
+          "filed": "2016-08-09",
+          "frame": "CY2014"
+        },
+        {
+          "fiscal_year": 2015,
+          "period_end": "2015-06-30",
+          "value": 11049000000.0,
+          "form": "10-K",
+          "filed": "2017-08-07",
+          "frame": "CY2015"
+        },
+        {
+          "fiscal_year": 2016,
+          "period_end": "2016-06-30",
+          "value": 13258000000.0,
+          "form": "8-K",
+          "filed": "2018-10-22",
+          "frame": "CY2016"
+        },
+        {
+          "fiscal_year": 2017,
+          "period_end": "2017-06-30",
+          "value": 13766000000.0,
+          "form": "10-K",
+          "filed": "2019-08-06",
+          "frame": "CY2017"
+        },
+        {
+          "fiscal_year": 2018,
+          "period_end": "2018-06-30",
+          "value": 13363000000.0,
+          "form": "10-K/A",
+          "filed": "2020-08-07",
+          "frame": "CY2018"
+        },
+        {
+          "fiscal_year": 2019,
+          "period_end": "2019-06-30",
+          "value": 5487000000.0,
+          "form": "10-K",
+          "filed": "2021-08-06",
+          "frame": "CY2019"
+        },
+        {
+          "fiscal_year": 2020,
+          "period_end": "2020-06-30",
+          "value": 15706000000.0,
+          "form": "10-K",
+          "filed": "2022-08-05",
+          "frame": "CY2020"
+        },
+        {
+          "fiscal_year": 2021,
+          "period_end": "2021-06-30",
+          "value": 17986000000.0,
+          "form": "10-K",
+          "filed": "2023-08-04",
+          "frame": "CY2021"
+        },
+        {
+          "fiscal_year": 2022,
+          "period_end": "2022-06-30",
+          "value": 17813000000.0,
+          "form": "10-K",
+          "filed": "2024-08-05",
+          "frame": "CY2022"
+        },
+        {
+          "fiscal_year": 2023,
+          "period_end": "2023-06-30",
+          "value": 18134000000.0,
+          "form": "10-K",
+          "filed": "2025-08-04",
+          "frame": "CY2023"
+        },
+        {
+          "fiscal_year": 2024,
+          "period_end": "2024-06-30",
+          "value": 18545000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2024"
+        },
+        {
+          "fiscal_year": 2025,
+          "period_end": "2025-06-30",
+          "value": 20451000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2025"
+        },
+        {
+          "fiscal_year": 2026,
+          "period_end": "2026-06-30",
+          "value": 19748000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2026"
+        }
+      ]
+    },
+    "net_income": {
+      "tag": "NetIncomeLoss",
+      "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/NetIncomeLoss.json",
+      "rows": [
+        {
+          "fiscal_year": 2007,
+          "period_end": "2007-06-30",
+          "value": 10340000000.0,
+          "form": "8-K",
+          "filed": "2010-01-29",
+          "frame": "CY2007"
+        },
+        {
+          "fiscal_year": 2008,
+          "period_end": "2008-06-30",
+          "value": 12075000000.0,
+          "form": "10-K",
+          "filed": "2010-08-13",
+          "frame": "CY2008"
+        },
+        {
+          "fiscal_year": 2009,
+          "period_end": "2009-06-30",
+          "value": 13436000000.0,
+          "form": "8-K",
+          "filed": "2012-02-10",
+          "frame": "CY2009"
+        },
+        {
+          "fiscal_year": 2010,
+          "period_end": "2010-06-30",
+          "value": 12736000000.0,
+          "form": "10-K",
+          "filed": "2012-08-08",
+          "frame": "CY2010"
+        },
+        {
+          "fiscal_year": 2011,
+          "period_end": "2011-06-30",
+          "value": 11797000000.0,
+          "form": "8-K",
+          "filed": "2013-10-28",
+          "frame": "CY2011"
+        },
+        {
+          "fiscal_year": 2012,
+          "period_end": "2012-06-30",
+          "value": 10756000000.0,
+          "form": "10-K",
+          "filed": "2014-08-08",
+          "frame": "CY2012"
+        },
+        {
+          "fiscal_year": 2013,
+          "period_end": "2013-06-30",
+          "value": 11312000000.0,
+          "form": "8-K",
+          "filed": "2015-10-26",
+          "frame": "CY2013"
+        },
+        {
+          "fiscal_year": 2014,
+          "period_end": "2014-06-30",
+          "value": 11643000000.0,
+          "form": "10-K",
+          "filed": "2016-08-09",
+          "frame": "CY2014"
+        },
+        {
+          "fiscal_year": 2015,
+          "period_end": "2015-06-30",
+          "value": 7036000000.0,
+          "form": "10-K",
+          "filed": "2017-08-07",
+          "frame": "CY2015"
+        },
+        {
+          "fiscal_year": 2016,
+          "period_end": "2016-06-30",
+          "value": 10508000000.0,
+          "form": "8-K",
+          "filed": "2018-10-22",
+          "frame": "CY2016"
+        },
+        {
+          "fiscal_year": 2017,
+          "period_end": "2017-06-30",
+          "value": 15326000000.0,
+          "form": "10-K",
+          "filed": "2019-08-06",
+          "frame": "CY2017"
+        },
+        {
+          "fiscal_year": 2018,
+          "period_end": "2018-06-30",
+          "value": 9750000000.0,
+          "form": "10-K/A",
+          "filed": "2020-08-07",
+          "frame": "CY2018"
+        },
+        {
+          "fiscal_year": 2019,
+          "period_end": "2019-06-30",
+          "value": 3897000000.0,
+          "form": "10-K",
+          "filed": "2021-08-06",
+          "frame": "CY2019"
+        },
+        {
+          "fiscal_year": 2020,
+          "period_end": "2020-06-30",
+          "value": 13027000000.0,
+          "form": "10-K",
+          "filed": "2022-08-05",
+          "frame": "CY2020"
+        },
+        {
+          "fiscal_year": 2021,
+          "period_end": "2021-06-30",
+          "value": 14306000000.0,
+          "form": "10-K",
+          "filed": "2023-08-04",
+          "frame": "CY2021"
+        },
+        {
+          "fiscal_year": 2022,
+          "period_end": "2022-06-30",
+          "value": 14742000000.0,
+          "form": "10-K",
+          "filed": "2024-08-05",
+          "frame": "CY2022"
+        },
+        {
+          "fiscal_year": 2023,
+          "period_end": "2023-06-30",
+          "value": 14653000000.0,
+          "form": "10-K",
+          "filed": "2025-08-04",
+          "frame": "CY2023"
+        },
+        {
+          "fiscal_year": 2024,
+          "period_end": "2024-06-30",
+          "value": 14879000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2024"
+        },
+        {
+          "fiscal_year": 2025,
+          "period_end": "2025-06-30",
+          "value": 15974000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2025"
+        },
+        {
+          "fiscal_year": 2026,
+          "period_end": "2026-06-30",
+          "value": 16046000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2026"
+        }
+      ]
+    },
+    "interest_expense": {
+      "tag": "InterestExpense",
+      "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/InterestExpense.json",
+      "rows": [
+        {
+          "fiscal_year": 2007,
+          "period_end": "2007-06-30",
+          "value": 1304000000.0,
+          "form": "8-K",
+          "filed": "2010-01-29",
+          "frame": "CY2007"
+        },
+        {
+          "fiscal_year": 2008,
+          "period_end": "2008-06-30",
+          "value": 1467000000.0,
+          "form": "10-K",
+          "filed": "2010-08-13",
+          "frame": "CY2008"
+        },
+        {
+          "fiscal_year": 2009,
+          "period_end": "2009-06-30",
+          "value": 1358000000.0,
+          "form": "8-K",
+          "filed": "2012-02-10",
+          "frame": "CY2009"
+        },
+        {
+          "fiscal_year": 2010,
+          "period_end": "2010-06-30",
+          "value": 946000000.0,
+          "form": "10-K",
+          "filed": "2012-08-08",
+          "frame": "CY2010"
+        },
+        {
+          "fiscal_year": 2011,
+          "period_end": "2011-06-30",
+          "value": 831000000.0,
+          "form": "8-K",
+          "filed": "2013-10-28",
+          "frame": "CY2011"
+        },
+        {
+          "fiscal_year": 2012,
+          "period_end": "2012-06-30",
+          "value": 769000000.0,
+          "form": "10-K",
+          "filed": "2014-08-08",
+          "frame": "CY2012"
+        },
+        {
+          "fiscal_year": 2013,
+          "period_end": "2013-06-30",
+          "value": 668000000.0,
+          "form": "8-K",
+          "filed": "2015-10-26",
+          "frame": "CY2013"
+        },
+        {
+          "fiscal_year": 2014,
+          "period_end": "2014-06-30",
+          "value": 709000000.0,
+          "form": "10-K",
+          "filed": "2016-08-09",
+          "frame": "CY2014"
+        },
+        {
+          "fiscal_year": 2015,
+          "period_end": "2015-06-30",
+          "value": 626000000.0,
+          "form": "10-K",
+          "filed": "2017-08-07",
+          "frame": "CY2015"
+        },
+        {
+          "fiscal_year": 2016,
+          "period_end": "2016-06-30",
+          "value": 579000000.0,
+          "form": "8-K",
+          "filed": "2018-10-22",
+          "frame": "CY2016"
+        },
+        {
+          "fiscal_year": 2017,
+          "period_end": "2017-06-30",
+          "value": 465000000.0,
+          "form": "10-K",
+          "filed": "2019-08-06",
+          "frame": "CY2017"
+        },
+        {
+          "fiscal_year": 2018,
+          "period_end": "2018-06-30",
+          "value": 506000000.0,
+          "form": "10-K/A",
+          "filed": "2020-08-07",
+          "frame": "CY2018"
+        },
+        {
+          "fiscal_year": 2019,
+          "period_end": "2019-06-30",
+          "value": 509000000.0,
+          "form": "10-K",
+          "filed": "2021-08-06",
+          "frame": "CY2019"
+        },
+        {
+          "fiscal_year": 2020,
+          "period_end": "2020-06-30",
+          "value": 465000000.0,
+          "form": "10-K",
+          "filed": "2022-08-05",
+          "frame": "CY2020"
+        },
+        {
+          "fiscal_year": 2021,
+          "period_end": "2021-06-30",
+          "value": 502000000.0,
+          "form": "10-K",
+          "filed": "2023-08-04",
+          "frame": "CY2021"
+        },
+        {
+          "fiscal_year": 2022,
+          "period_end": "2022-06-30",
+          "value": 439000000.0,
+          "form": "10-K",
+          "filed": "2023-08-04",
+          "frame": "CY2022"
+        },
+        {
+          "fiscal_year": 2023,
+          "period_end": "2023-06-30",
+          "value": 756000000.0,
+          "form": "10-K",
+          "filed": "2023-08-04",
+          "frame": "CY2023"
+        }
+      ]
+    },
+    "income_tax": {
+      "tag": "IncomeTaxExpenseBenefit",
+      "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/IncomeTaxExpenseBenefit.json",
+      "rows": [
+        {
+          "fiscal_year": 2007,
+          "period_end": "2007-06-30",
+          "value": 4000000000.0,
+          "form": "8-K",
+          "filed": "2010-01-29",
+          "frame": "CY2007"
+        },
+        {
+          "fiscal_year": 2008,
+          "period_end": "2008-06-30",
+          "value": 3594000000.0,
+          "form": "10-K",
+          "filed": "2010-08-13",
+          "frame": "CY2008"
+        },
+        {
+          "fiscal_year": 2009,
+          "period_end": "2009-06-30",
+          "value": 3733000000.0,
+          "form": "8-K",
+          "filed": "2012-02-10",
+          "frame": "CY2009"
+        },
+        {
+          "fiscal_year": 2010,
+          "period_end": "2010-06-30",
+          "value": 4017000000.0,
+          "form": "10-K",
+          "filed": "2012-08-08",
+          "frame": "CY2010"
+        },
+        {
+          "fiscal_year": 2011,
+          "period_end": "2011-06-30",
+          "value": 3299000000.0,
+          "form": "8-K",
+          "filed": "2013-10-28",
+          "frame": "CY2011"
+        },
+        {
+          "fiscal_year": 2012,
+          "period_end": "2012-06-30",
+          "value": 3378000000.0,
+          "form": "10-K",
+          "filed": "2014-08-08",
+          "frame": "CY2012"
+        },
+        {
+          "fiscal_year": 2013,
+          "period_end": "2013-06-30",
+          "value": 3062000000.0,
+          "form": "8-K",
+          "filed": "2015-10-26",
+          "frame": "CY2013"
+        },
+        {
+          "fiscal_year": 2014,
+          "period_end": "2014-06-30",
+          "value": 2851000000.0,
+          "form": "10-K",
+          "filed": "2016-08-09",
+          "frame": "CY2014"
+        },
+        {
+          "fiscal_year": 2015,
+          "period_end": "2015-06-30",
+          "value": 2725000000.0,
+          "form": "10-K",
+          "filed": "2017-08-07",
+          "frame": "CY2015"
+        },
+        {
+          "fiscal_year": 2016,
+          "period_end": "2016-06-30",
+          "value": 3342000000.0,
+          "form": "8-K",
+          "filed": "2018-10-22",
+          "frame": "CY2016"
+        },
+        {
+          "fiscal_year": 2017,
+          "period_end": "2017-06-30",
+          "value": 3063000000.0,
+          "form": "10-K",
+          "filed": "2019-08-06",
+          "frame": "CY2017"
+        },
+        {
+          "fiscal_year": 2018,
+          "period_end": "2018-06-30",
+          "value": 3465000000.0,
+          "form": "10-K/A",
+          "filed": "2020-08-07",
+          "frame": "CY2018"
+        },
+        {
+          "fiscal_year": 2019,
+          "period_end": "2019-06-30",
+          "value": 2103000000.0,
+          "form": "10-K",
+          "filed": "2021-08-06",
+          "frame": "CY2019"
+        },
+        {
+          "fiscal_year": 2020,
+          "period_end": "2020-06-30",
+          "value": 2731000000.0,
+          "form": "10-K",
+          "filed": "2022-08-05",
+          "frame": "CY2020"
+        },
+        {
+          "fiscal_year": 2021,
+          "period_end": "2021-06-30",
+          "value": 3263000000.0,
+          "form": "10-K",
+          "filed": "2023-08-04",
+          "frame": "CY2021"
+        },
+        {
+          "fiscal_year": 2022,
+          "period_end": "2022-06-30",
+          "value": 3202000000.0,
+          "form": "10-K",
+          "filed": "2024-08-05",
+          "frame": "CY2022"
+        },
+        {
+          "fiscal_year": 2023,
+          "period_end": "2023-06-30",
+          "value": 3615000000.0,
+          "form": "10-K",
+          "filed": "2025-08-04",
+          "frame": "CY2023"
+        },
+        {
+          "fiscal_year": 2024,
+          "period_end": "2024-06-30",
+          "value": 3787000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2024"
+        },
+        {
+          "fiscal_year": 2025,
+          "period_end": "2025-06-30",
+          "value": 4102000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2025"
+        },
+        {
+          "fiscal_year": 2026,
+          "period_end": "2026-06-30",
+          "value": 4233000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2026"
+        }
+      ]
+    },
+    "sga": {
+      "tag": "SellingGeneralAndAdministrativeExpense",
+      "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/SellingGeneralAndAdministrativeExpense.json",
+      "rows": [
+        {
+          "fiscal_year": 2007,
+          "period_end": "2007-06-30",
+          "value": 22580000000.0,
+          "form": "8-K",
+          "filed": "2010-01-29",
+          "frame": "CY2007"
+        },
+        {
+          "fiscal_year": 2008,
+          "period_end": "2008-06-30",
+          "value": 24017000000.0,
+          "form": "10-K",
+          "filed": "2010-08-13",
+          "frame": "CY2008"
+        },
+        {
+          "fiscal_year": 2009,
+          "period_end": "2009-06-30",
+          "value": 22630000000.0,
+          "form": "8-K",
+          "filed": "2012-02-10",
+          "frame": "CY2009"
+        },
+        {
+          "fiscal_year": 2010,
+          "period_end": "2010-06-30",
+          "value": 24793000000.0,
+          "form": "10-K",
+          "filed": "2012-08-08",
+          "frame": "CY2010"
+        },
+        {
+          "fiscal_year": 2011,
+          "period_end": "2011-06-30",
+          "value": 25750000000.0,
+          "form": "8-K",
+          "filed": "2013-10-28",
+          "frame": "CY2011"
+        },
+        {
+          "fiscal_year": 2012,
+          "period_end": "2012-06-30",
+          "value": 25984000000.0,
+          "form": "10-K",
+          "filed": "2014-08-08",
+          "frame": "CY2012"
+        },
+        {
+          "fiscal_year": 2013,
+          "period_end": "2013-06-30",
+          "value": 22499000000.0,
+          "form": "8-K",
+          "filed": "2015-10-26",
+          "frame": "CY2013"
+        },
+        {
+          "fiscal_year": 2014,
+          "period_end": "2014-06-30",
+          "value": 21461000000.0,
+          "form": "10-K",
+          "filed": "2016-08-09",
+          "frame": "CY2014"
+        },
+        {
+          "fiscal_year": 2015,
+          "period_end": "2015-06-30",
+          "value": 20616000000.0,
+          "form": "10-K",
+          "filed": "2017-08-07",
+          "frame": "CY2015"
+        },
+        {
+          "fiscal_year": 2016,
+          "period_end": "2016-06-30",
+          "value": 19017000000.0,
+          "form": "8-K",
+          "filed": "2018-10-22",
+          "frame": "CY2016"
+        },
+        {
+          "fiscal_year": 2017,
+          "period_end": "2017-06-30",
+          "value": 18654000000.0,
+          "form": "10-K",
+          "filed": "2019-08-06",
+          "frame": "CY2017"
+        },
+        {
+          "fiscal_year": 2018,
+          "period_end": "2018-06-30",
+          "value": 19037000000.0,
+          "form": "10-K/A",
+          "filed": "2020-08-07",
+          "frame": "CY2018"
+        },
+        {
+          "fiscal_year": 2019,
+          "period_end": "2019-06-30",
+          "value": 19084000000.0,
+          "form": "10-K",
+          "filed": "2021-08-06",
+          "frame": "CY2019"
+        },
+        {
+          "fiscal_year": 2020,
+          "period_end": "2020-06-30",
+          "value": 19994000000.0,
+          "form": "10-K",
+          "filed": "2022-08-05",
+          "frame": "CY2020"
+        },
+        {
+          "fiscal_year": 2021,
+          "period_end": "2021-06-30",
+          "value": 21024000000.0,
+          "form": "10-K",
+          "filed": "2023-08-04",
+          "frame": "CY2021"
+        },
+        {
+          "fiscal_year": 2022,
+          "period_end": "2022-06-30",
+          "value": 20217000000.0,
+          "form": "10-K",
+          "filed": "2024-08-05",
+          "frame": "CY2022"
+        },
+        {
+          "fiscal_year": 2023,
+          "period_end": "2023-06-30",
+          "value": 21112000000.0,
+          "form": "10-K",
+          "filed": "2025-08-04",
+          "frame": "CY2023"
+        },
+        {
+          "fiscal_year": 2024,
+          "period_end": "2024-06-30",
+          "value": 23305000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2024"
+        },
+        {
+          "fiscal_year": 2025,
+          "period_end": "2025-06-30",
+          "value": 22669000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2025"
+        },
+        {
+          "fiscal_year": 2026,
+          "period_end": "2026-06-30",
+          "value": 23922000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2026"
+        }
+      ]
+    },
+    "depreciation_amortization": {
+      "tag": "DepreciationDepletionAndAmortization",
+      "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000080424/us-gaap/DepreciationDepletionAndAmortization.json",
+      "rows": [
+        {
+          "fiscal_year": 2009,
+          "period_end": "2009-06-30",
+          "value": 3082000000.0,
+          "form": "8-K",
+          "filed": "2012-02-10",
+          "frame": "CY2009"
+        },
+        {
+          "fiscal_year": 2010,
+          "period_end": "2010-06-30",
+          "value": 3108000000.0,
+          "form": "10-K",
+          "filed": "2012-08-08",
+          "frame": "CY2010"
+        },
+        {
+          "fiscal_year": 2011,
+          "period_end": "2011-06-30",
+          "value": 2838000000.0,
+          "form": "8-K",
+          "filed": "2013-10-28",
+          "frame": "CY2011"
+        },
+        {
+          "fiscal_year": 2012,
+          "period_end": "2012-06-30",
+          "value": 3204000000.0,
+          "form": "10-K",
+          "filed": "2014-08-08",
+          "frame": "CY2012"
+        },
+        {
+          "fiscal_year": 2013,
+          "period_end": "2013-06-30",
+          "value": 2982000000.0,
+          "form": "8-K",
+          "filed": "2015-10-26",
+          "frame": "CY2013"
+        },
+        {
+          "fiscal_year": 2014,
+          "period_end": "2014-06-30",
+          "value": 3141000000.0,
+          "form": "10-K",
+          "filed": "2016-08-09",
+          "frame": "CY2014"
+        },
+        {
+          "fiscal_year": 2015,
+          "period_end": "2015-06-30",
+          "value": 3134000000.0,
+          "form": "10-K",
+          "filed": "2017-08-07",
+          "frame": "CY2015"
+        },
+        {
+          "fiscal_year": 2016,
+          "period_end": "2016-06-30",
+          "value": 3078000000.0,
+          "form": "8-K",
+          "filed": "2018-10-22",
+          "frame": "CY2016"
+        },
+        {
+          "fiscal_year": 2017,
+          "period_end": "2017-06-30",
+          "value": 2820000000.0,
+          "form": "10-K",
+          "filed": "2019-08-06",
+          "frame": "CY2017"
+        },
+        {
+          "fiscal_year": 2018,
+          "period_end": "2018-06-30",
+          "value": 2834000000.0,
+          "form": "10-K/A",
+          "filed": "2020-08-07",
+          "frame": "CY2018"
+        },
+        {
+          "fiscal_year": 2019,
+          "period_end": "2019-06-30",
+          "value": 2824000000.0,
+          "form": "10-K",
+          "filed": "2021-08-06",
+          "frame": "CY2019"
+        },
+        {
+          "fiscal_year": 2020,
+          "period_end": "2020-06-30",
+          "value": 3013000000.0,
+          "form": "10-K",
+          "filed": "2022-08-05",
+          "frame": "CY2020"
+        },
+        {
+          "fiscal_year": 2021,
+          "period_end": "2021-06-30",
+          "value": 2735000000.0,
+          "form": "10-K",
+          "filed": "2023-08-04",
+          "frame": "CY2021"
+        },
+        {
+          "fiscal_year": 2022,
+          "period_end": "2022-06-30",
+          "value": 2807000000.0,
+          "form": "10-K",
+          "filed": "2024-08-05",
+          "frame": "CY2022"
+        },
+        {
+          "fiscal_year": 2023,
+          "period_end": "2023-06-30",
+          "value": 2714000000.0,
+          "form": "10-K",
+          "filed": "2025-08-04",
+          "frame": "CY2023"
+        },
+        {
+          "fiscal_year": 2024,
+          "period_end": "2024-06-30",
+          "value": 2896000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2024"
+        },
+        {
+          "fiscal_year": 2025,
+          "period_end": "2025-06-30",
+          "value": 2847000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2025"
+        },
+        {
+          "fiscal_year": 2026,
+          "period_end": "2026-06-30",
+          "value": 3160000000.0,
+          "form": "10-K",
+          "filed": "2026-08-04",
+          "frame": "CY2026"
+        }
+      ]
+    }
+  }
+}

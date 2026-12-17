@@ -1,0 +1,40 @@
+[
+  {
+    "file": "us_KO.json",
+    "fields": [
+      "depreciation_amortization",
+      "gross_profit",
+      "income_tax",
+      "interest_expense",
+      "net_income",
+      "operating_income",
+      "revenue",
+      "sga"
+    ]
+  },
+  {
+    "file": "us_PEP.json",
+    "fields": [
+      "depreciation_amortization",
+      "gross_profit",
+      "income_tax",
+      "interest_expense",
+      "net_income",
+      "operating_income",
+      "revenue",
+      "sga"
+    ]
+  },
+  {
+    "file": "us_PG.json",
+    "fields": [
+      "depreciation_amortization",
+      "income_tax",
+      "interest_expense",
+      "net_income",
+      "operating_income",
+      "revenue",
+      "sga"
+    ]
+  }
+]

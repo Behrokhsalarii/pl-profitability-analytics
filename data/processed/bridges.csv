@@ -1,0 +1,52 @@
+component,value,kind,ticker
+Net income 2024,19722206000.0,start,1120.SR
+path: C: single step (insufficient line items),,meta,1120.SR
+Δ net income (single step; P&L lines unavailable),5069548000.0,delta,1120.SR
+Net income 2025,24791754000.0,end,1120.SR
+RECONCILIATION (must be ~0),0.0,check,1120.SR
+Net income 2024,1538542000.0,start,2010.SR
+path: A: GP - SGA - otherOpex + nonOp,,meta,2010.SR
+Δ gross profit,-4363853000.0,delta,2010.SR
+"Δ SGA (expense, sign flipped)",-318122000.0,delta,2010.SR
+Δ other operating expenses (residual),1018280000.0,delta,2010.SR
+Δ non-operating net (interest+tax+other),-23654078000.0,delta,2010.SR
+Net income 2025,-25779231000.0,end,2010.SR
+RECONCILIATION (must be ~0),0.0,check,2010.SR
+Net income 2024,393891000000.0,start,2222.SR
+path: A: GP - SGA - otherOpex + nonOp,,meta,2222.SR
+Δ gross profit,-51431000000.0,delta,2222.SR
+"Δ SGA (expense, sign flipped)",5435000000.0,delta,2222.SR
+Δ other operating expenses (residual),-1216000000.0,delta,2222.SR
+Δ non-operating net (interest+tax+other),1363000000.0,delta,2222.SR
+Net income 2025,348042000000.0,end,2222.SR
+RECONCILIATION (must be ~0),0.0,check,2222.SR
+Net income 2024,2313100000.0,start,2280.SR
+path: A: GP - SGA - otherOpex + nonOp,,meta,2280.SR
+Δ gross profit,257558000.0,delta,2280.SR
+"Δ SGA (expense, sign flipped)",-114143000.0,delta,2280.SR
+Δ other operating expenses (residual),-210111000.0,delta,2280.SR
+Δ non-operating net (interest+tax+other),209689000.0,delta,2280.SR
+Net income 2025,2456093000.0,end,2280.SR
+RECONCILIATION (must be ~0),0.0,check,2280.SR
+Net income 2024,10631000000.0,start,KO
+path: A: GP - SGA - otherOpex + nonOp,,meta,KO
+Δ gross profit,807000000.0,delta,KO
+"Δ SGA (expense, sign flipped)",61000000.0,delta,KO
+Δ other operating expenses (residual),2902000000.0,delta,KO
+Δ non-operating net (interest+tax+other),-1294000000.0,delta,KO
+Net income 2025,13107000000.0,end,KO
+RECONCILIATION (must be ~0),0.0,check,KO
+Net income 2024,9578000000.0,start,PEP
+path: A: GP - SGA - otherOpex + nonOp,,meta,PEP
+Δ gross profit,749000000.0,delta,PEP
+"Δ SGA (expense, sign flipped)",-178000000.0,delta,PEP
+Δ other operating expenses (residual),-1960000000.0,delta,PEP
+Δ non-operating net (interest+tax+other),51000000.0,delta,PEP
+Net income 2025,8240000000.0,end,PEP
+RECONCILIATION (must be ~0),0.0,check,PEP
+Net income 2025,15974000000.0,start,PG
+path: B: OI + nonOp (no GrossProfit tag for this filer),,meta,PG
+Δ operating income,-703000000.0,delta,PG
+Δ non-operating net (interest+tax+other),775000000.0,delta,PG
+Net income 2026,16046000000.0,end,PG
+RECONCILIATION (must be ~0),0.0,check,PG
